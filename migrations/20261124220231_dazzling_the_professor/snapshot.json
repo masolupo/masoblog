@@ -1,0 +1,47 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "98d286ea-89d0-4abd-a751-3bfe20903c28",
+  "prevIds": [
+    "9fbb6dd1-9893-46ab-9524-1484bbb010cd"
+  ],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "todo",
+        "asd"
+      ],
+      "writes": [
+        "s|col|public.todo.asd",
+        "n|col|public.todo.asd",
+        "e|col|public.todo.asd"
+      ],
+      "reads": [
+        "n|tbl|public.todo",
+        "n|sch|public"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "public",
+        "table": "todo",
+        "name": "asd",
+        "type": "boolean",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "false",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

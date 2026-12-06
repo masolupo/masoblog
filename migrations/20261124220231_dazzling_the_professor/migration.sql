@@ -1,0 +1,1 @@
+ALTER TABLE "todo" ADD COLUMN "asd" boolean DEFAULT false NOT NULL;
