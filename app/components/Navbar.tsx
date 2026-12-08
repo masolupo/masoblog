@@ -6,6 +6,7 @@ import { Trash } from "lucide-react";
 import { Plus } from "lucide-react";
 import { Pencil } from "lucide-react";
 
+import Link from "next/link";
 import { useState } from "react";
 
 const Navbar = () => {
@@ -13,10 +14,12 @@ const Navbar = () => {
 
 	return (
 		<div>
-			<div className="border text-black bg-white py-3 px-4 relative flex items-center">
+			<div className="border text-black bg-white py-3 px-4 relative flex items-center space-x-10">
 				<button className="cursor-pointer" onClick={() => setOpen(true)}>
 					<MenuIcon />
 				</button>
+				<Link href="/article">uanm</Link>
+				<Link href="/">home</Link>
 			</div>
 			<div className="">
 				<div
