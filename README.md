@@ -1,5 +1,4 @@
 12/3/2026 10:21 PM
-
 Riflessioni del giovedì sera.
 Ho riscoperto dopo un bel po' di tempo il piacere di programmare,
 e ho fatto una riflessione interessante sul perfezionismo, e sul fatto che nel passato (senza l'intelligenza artificiale)
@@ -14,3 +13,6 @@ faceva le cose (non tutti almeno), semplicemente le facevano, come venivano.
 Quello che conta è il risultato, se cerchi la perfezione nel percorso ti perdi.
 Il vero studio non era il codice, non era un linguaggio o una scelta architetturale, era semplicemente cercare con i propri
 mezzi di ottenere un risultato.
+
+12/8 4:34 AM
+Divertirsi in quello che si fa è fondamentale, non basta darsi un obiettivo preciso su qualcosa che funziona e copiarlo, deve anche appassionarti, per riuscire a tirare fuori la creatività.

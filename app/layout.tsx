@@ -1,8 +1,26 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import {
+	Geist,
+	Geist_Mono,
+	JetBrains_Mono,
+	Castoro_Titling,
+	Roboto,
+} from "next/font/google";
 import "./globals.css";
 import Topbar from "./components/Topbar";
 import Navbar from "./components/Navbar";
+
+const playfair = Roboto({
+	weight: "800",
+	variable: "--font-play",
+	subsets: ["latin"],
+});
+
+const castoroTitling = Castoro_Titling({
+	weight: "400",
+	variable: "--font-castoro",
+	subsets: ["latin"],
+});
 
 const geistSans = Geist({
 	variable: "--font-geist-sans",
@@ -11,6 +29,11 @@ const geistSans = Geist({
 
 const geistMono = Geist_Mono({
 	variable: "--font-geist-mono",
+	subsets: ["latin"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+	variable: "--font-jetbrain-mono",
 	subsets: ["latin"],
 });
 
@@ -23,12 +46,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 	return (
 		<html
 			lang="en"
-			className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+			className={`${jetbrainsMono.variable} ${geistMono.variable} ${geistSans.variable} ${castoroTitling.variable} ${playfair.variable} h-full antialiased`}
 		>
 			<body className="min-h-screen  flex flex-col ">
 				<Topbar />
 				<Navbar />
-				<div className="flex-1 bg-white  text-black flex justify-center">
+				<div className="flex-1 bg-background text-black flex justify-center">
 					<div className="w-7/10 p-10">{children}</div>
 				</div>
 			</body>

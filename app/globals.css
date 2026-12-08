@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-	--background: #171717;
-	--foreground: #ffffff;
+	--background: #ffffff;
+	--foreground: #17171717;
 }
 
 @theme inline {
@@ -10,6 +10,9 @@
 	--color-foreground: var(--foreground);
 	--font-sans: var(--font-geist-sans);
 	--font-mono: var(--font-geist-mono);
+	--font-jetmono: var(--font-jetbrain-mono);
+	--font-castoro: var(--font-castoro);
+	--font-play: var(--font-play);
 }
 
 @media (prefers-color-scheme: light) {
@@ -23,4 +26,8 @@ body {
 	background: var(--background);
 	color: var(--foreground);
 	font-family: Arial, Helvetica, sans-serif;
+}
+
+.category-style {
+	@apply font-jetmono text-xs tracking-[0.5em];
 }

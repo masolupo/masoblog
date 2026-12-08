@@ -7,16 +7,17 @@ const Miniature = () => {
 				<Image
 					alt="bomboclat"
 					src="/asd.jpg"
+					sizes="100vw"
 					fill
 					style={{ objectFit: "cover" }}
 				/>
 			</div>
 			<div className="flex flex-col space-y-2">
-				<div className="font-bold text-xs">PENSIERI</div>
-				<div className=" font-extrabold text-lg/5 flex-1">
+				<div className="category-style">PENSIERI</div>
+				<div className="font-extrabold text-xl/6 flex-1 font-play">
 					Riflessioni di vita vera wanm o frat aksnd
 				</div>
-				<div className=" font-bold text-xs">by Masolupo</div>
+				<div className="category-style">BY MASOLUPO</div>
 			</div>
 		</div>
 	);
