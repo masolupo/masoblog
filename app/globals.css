@@ -28,7 +28,7 @@ body {
 }
 
 .category-style {
-	@apply font-jetmono text-[0.65rem] tracking-[0.5em];
+	@apply font-jetmono text-[0.60rem] tracking-[0.5em];
 }
 
 .sidebar-item {

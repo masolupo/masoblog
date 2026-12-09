@@ -3,7 +3,7 @@ import Image from "next/image";
 const Miniature = () => {
 	return (
 		<div className="flex space-x-4">
-			<div className=" aspect-square relative h-35">
+			<div className=" aspect-square relative h-30">
 				<Image
 					alt="bomboclat"
 					src="/asd.jpg"
