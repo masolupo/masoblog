@@ -8,11 +8,10 @@
 @theme inline {
 	--color-background: var(--background);
 	--color-foreground: var(--foreground);
-	--font-sans: var(--font-geist-sans);
-	--font-mono: var(--font-geist-mono);
 	--font-jetmono: var(--font-jetbrain-mono);
-	--font-castoro: var(--font-castoro);
-	--font-play: var(--font-play);
+	--font-merry: var(--font-merriweather);
+	--font-rob: var(--font-roboto-cond);
+	--font-title: var(--font-fjalla-one);
 }
 
 @media (prefers-color-scheme: light) {
@@ -29,5 +28,9 @@ body {
 }
 
 .category-style {
-	@apply font-jetmono text-xs tracking-[0.5em];
+	@apply font-jetmono text-[0.65rem] tracking-[0.5em];
+}
+
+.sidebar-item {
+	@apply text-start cursor-pointer flex space-x-4 items-center;
 }

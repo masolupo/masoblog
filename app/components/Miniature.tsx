@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const Miniature = () => {
 	return (
-		<div className="flex space-x-2">
+		<div className="flex space-x-4">
 			<div className=" aspect-square relative h-35">
 				<Image
 					alt="bomboclat"
@@ -14,10 +14,10 @@ const Miniature = () => {
 			</div>
 			<div className="flex flex-col space-y-2">
 				<div className="category-style">PENSIERI</div>
-				<div className="font-extrabold text-xl/6 flex-1 font-play">
+				<div className="font-extrabold text-xl/6 flex-1 font-title">
 					Riflessioni di vita vera wanm o frat aksnd
 				</div>
-				<div className="category-style">BY MASOLUPO</div>
+				<div className="category-style">By Masolupo</div>
 			</div>
 		</div>
 	);

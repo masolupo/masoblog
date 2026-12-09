@@ -1,39 +1,27 @@
 import type { Metadata } from "next";
 import {
-	Geist,
-	Geist_Mono,
 	JetBrains_Mono,
-	Castoro_Titling,
-	Roboto,
+	Merriweather,
+	Roboto_Condensed,
+	Fjalla_One,
 } from "next/font/google";
 import "./globals.css";
 import Topbar from "./components/Topbar";
 import Navbar from "./components/Navbar";
 
-const playfair = Roboto({
-	weight: "800",
-	variable: "--font-play",
-	subsets: ["latin"],
-});
-
-const castoroTitling = Castoro_Titling({
-	weight: "400",
-	variable: "--font-castoro",
-	subsets: ["latin"],
-});
-
-const geistSans = Geist({
-	variable: "--font-geist-sans",
-	subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-	variable: "--font-geist-mono",
+const merri = Merriweather({
+	variable: "--font-merriweather",
 	subsets: ["latin"],
 });
 
 const jetbrainsMono = JetBrains_Mono({
 	variable: "--font-jetbrain-mono",
+	subsets: ["latin"],
+});
+
+const fj = Fjalla_One({
+	weight: "400",
+	variable: "--font-fjalla-one",
 	subsets: ["latin"],
 });
 
@@ -46,7 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 	return (
 		<html
 			lang="en"
-			className={`${jetbrainsMono.variable} ${geistMono.variable} ${geistSans.variable} ${castoroTitling.variable} ${playfair.variable} h-full antialiased`}
+			className={`${jetbrainsMono.variable} ${fj.variable} ${merri.variable} h-full antialiased`}
 		>
 			<body className="min-h-screen  flex flex-col ">
 				<Topbar />

@@ -4,7 +4,7 @@ import Article from "./components/Article";
 const Home = () => {
 	return (
 		<>
-			<div className="flex space-x-10">
+			<div className="flex space-x-11">
 				<div className="flex flex-col space-y-14 w-4/10">
 					<Miniature />
 					<Miniature />

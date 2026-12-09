@@ -1,43 +1,33 @@
-"use client";
-
 import Image from "next/image";
-import React, { useState } from "react";
 
 const Article = () => {
-	const [img, setImg] = useState("/d.png");
-
 	return (
-		<div className="space-y-5 w-full">
-			<div className="category-style text-center">PENSIERI</div>
-			<div className="font font-extrabold text-3xl text-center font-play">
-				Pensieri assurdi sulla vita del mindset cim
+		<div className="space-y-10 w-full">
+			<div className="justify-center flex flex-col items-center">
+				<div className="w-9/10 space-y-6">
+					<div className="category-style text-center">PENSIERI</div>
+					<div className=" font-title font-extrabold text-5xl text-center">
+						Pensieri assurdi sulla vita del mindset cim
+					</div>
+					<div className="text-sm font-merry text-center">
+						Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi quos
+						inventore eveniet! Officiis, pariatur quam similique perspiciatis
+						voluptas, assumenda doloribus eum veritatis, tempora repudiandae
+						architecto totam animi nisi explicabo sit.
+					</div>
+					<div className="category-style text-center">By Masolupo</div>
+				</div>
 			</div>
-			<div className="text-sm font-play">
-				Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque
-				reiciendis doloremque, soluta deleniti voluptate quod, eum laborum
-				voluptatum, quisquam odio labore rerum. Voluptates numquam cupiditate ab
-				delectus quia, quo recusandae?
-			</div>
-			<div className="category-style text-center">By Masolupo</div>
-			<button
-				className="text-center border"
-				onClick={() => {
-					if (img === "/d.png") setImg("/asd.jpg");
-					else setImg("/d.png");
-				}}
-			>
-				test img
-			</button>
 			<div className="aspect-video relative">
 				<Image
-					src={img}
+					src="/asd.jpg"
 					alt="wanm"
 					sizes="100vw"
 					fill
 					style={{ objectFit: "cover" }}
 				/>
 			</div>
-			<div>
+			<div className="font-merry">
 				Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi minima
 				nostrum optio magnam corporis vitae quae labore, corrupti repudiandae
 				delectus natus totam accusamus nobis aperiam sit ea voluptatum

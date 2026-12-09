@@ -5,6 +5,7 @@ import { X } from "lucide-react";
 import { Trash } from "lucide-react";
 import { Plus } from "lucide-react";
 import { Pencil } from "lucide-react";
+import { Home } from "lucide-react";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -18,8 +19,16 @@ const Navbar = () => {
 				<button className="cursor-pointer" onClick={() => setOpen(true)}>
 					<MenuIcon />
 				</button>
+				<Link href="/">
+					<Home />
+				</Link>
 				<Link href="/article">uanm</Link>
-				<Link href="/">home</Link>
+				<Link className="category-style" href="/">
+					PENSIERI
+				</Link>
+				<Link className="category-style" href="/">
+					TECNOLOGIA
+				</Link>
 			</div>
 			<div className="">
 				<div
@@ -27,17 +36,30 @@ const Navbar = () => {
 				>
 					<div className="flex  w-full p-8">
 						<div className=" space-y-5 flex flex-col">
-							<button className="text-start cursor-pointer flex space-x-4 items-center">
+							<button className="sidebar-item">
 								<Plus className="w-4" />
 								<div>Aggiungi un articolo</div>
 							</button>
-							<button className="text-start cursor-pointer flex space-x-4 items-center">
+							<button className="sidebar-item">
 								<Trash className="w-4" />
 								<div>Rimuovi un articolo</div>
 							</button>
-							<button className="text-start cursor-pointer flex space-x-4 items-center">
+							<button className="sidebar-item">
 								<Pencil className="w-4" />
 								<div>Modifica un articolo</div>
+							</button>
+							<div className=""></div>
+							<button className="sidebar-item">
+								<Plus className="w-4" />
+								<div>Aggiungi una categoria</div>
+							</button>
+							<button className="sidebar-item">
+								<Trash className="w-4" />
+								<div>Rimuovi una categoria</div>
+							</button>
+							<button className="sidebar-item">
+								<Pencil className="w-4" />
+								<div>Modifica una categoria</div>
 							</button>
 						</div>
 						<div
