@@ -36,9 +36,9 @@ const Navbar = () => {
 				>
 					<div className="flex  w-full p-8">
 						<div className=" space-y-5 flex flex-col">
-							<button className="sidebar-item">
+							<button className="sidebar-item" onClick={() => setOpen(false)}>
 								<Plus className="w-4" />
-								<div>Aggiungi un articolo</div>
+								<Link href="/add-article">Aggiungi un articolo</Link>
 							</button>
 							<button className="sidebar-item">
 								<Trash className="w-4" />
